@@ -1,0 +1,29 @@
+# Model config (key = model short name, as in the vector files)
+#   huggingface           -> HF model id for from_pretrained(...)
+#   generate_kwargs       -> model.generate(...)
+#   chat_template_kwargs  -> tokenizer.apply_chat_template(...)
+
+# Llama recommended settings
+llama31-8B:
+  huggingface: meta-llama/Llama-3.1-8B-Instruct
+  generate_kwargs:
+    do_sample: true
+    temperature: 0.6
+    top_p: 0.9
+    max_new_tokens: 2048
+  chat_template_kwargs: {}
+
+# Qwen recommended (non-thinking mode) settings
+qwen35-9B:
+  huggingface: Qwen/Qwen3.5-9B
+  generate_kwargs:
+    do_sample: true
+    temperature: 0.7
+    top_p: 0.8
+    top_k: 20
+    min_p: 0.0
+    repetition_penalty: 1.0
+    presence_penalty: 1.5  # applied only if transformers GenerationConfig supports it
+    max_new_tokens: 2048
+  chat_template_kwargs:
+    enable_thinking: false

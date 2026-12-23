@@ -5,7 +5,7 @@ Reference: https://arxiv.org/abs/2507.21509
 Note:
 	- In our work, we have modified layer indexing and kept tested minimal version.
 
-Our (Personality-Puppet) paper:
+Our (Personality-Puppet) paper: https://github.com/idramalab/personality-puppet/blob/main/puppet_paper.pdf
 """
 
 import torch

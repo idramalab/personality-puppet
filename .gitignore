@@ -130,5 +130,6 @@ puppet_dataset/*
 *.tar.zst
 
 # notes (keep README only)
+PLAN.md
 *.md
 !README.md
